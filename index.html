@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Narrator — Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #5a5a5a;
+    --rule: #e2e2e2;
+    --accent: #2b5fd9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a;
+      --fg: #e8e8e8;
+      --muted: #a3a3a3;
+      --rule: #2c2f36;
+      --accent: #7aa2f7;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 5rem;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin-bottom: 0.25rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 2.5rem;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 1.5rem;
+  }
+  p, li { color: var(--fg); }
+  ul { padding-left: 1.25rem; }
+  a { color: var(--accent); }
+  code {
+    background: color-mix(in srgb, var(--fg) 8%, transparent);
+    padding: 0.1em 0.35em;
+    border-radius: 0.3em;
+    font-size: 0.9em;
+  }
+  .summary {
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    border-radius: 0.6rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 2rem;
+  }
+  .summary p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AI Narrator — Privacy Policy</h1>
+  <p class="meta">Effective date: July 31, 2026</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong> AI Narrator processes your files entirely on your own device. It does not collect, upload, or store your presentations, audiobooks, documents, or any personal content on any server. There are no user accounts, no analytics, and no advertising.</p>
+  </div>
+
+  <h2>What AI Narrator does</h2>
+  <p>AI Narrator is an offline application for macOS, Windows, iOS, and Android that converts presentations (PPTX/Keynote) and documents (EPUB/TXT/DOCX/PDF) into narrated audio using on-device text-to-speech. All narration, text-to-speech synthesis, and export processing run locally on your device. Your source files and generated output never leave your device unless you choose to export, save, or share them yourself.</p>
+
+  <h2>Data we collect</h2>
+  <p>We do not collect any personal data, usage analytics, crash reports, or telemetry. The app does not require sign-in or a user account of any kind.</p>
+
+  <h2>One-time voice model downloads</h2>
+  <p>The first time you use a given voice, the app downloads the corresponding text-to-speech model files over HTTPS from public GitHub Releases. This is a one-time, anonymous file download (no personal or usage data is attached to the request) so the app can perform narration entirely offline afterward.</p>
+
+  <h2>Android: scanned-PDF text recognition (Google ML Kit)</h2>
+  <p>When importing a scanned (image-only) PDF on Android, AI Narrator uses Google's ML Kit Text Recognition library to extract text on-device. Per Google's <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit Terms of Service</a>, this library periodically contacts Google's servers to check for model and hardware-compatibility updates and to send performance metrics. This exchange happens directly between your device and Google and is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>; AI Narrator itself does not receive, transmit, or store this data.</p>
+  <p>This applies only to the scanned-PDF import path on Android. The equivalent feature on iOS uses Apple's on-device Vision framework, which does not contact any server.</p>
+
+  <h2>Third-party components</h2>
+  <p>AI Narrator bundles open-source and licensed components (text-to-speech engines, PDF rendering, audio/video encoding) that all run locally on your device to process your files. None of them transmit your content off-device. See the project's dependency documentation for the full list.</p>
+
+  <h2>Children's privacy</h2>
+  <p>AI Narrator is not directed at children and does not knowingly collect data from anyone, regardless of age, because it does not collect personal data at all.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted here with a revised effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent to <a href="mailto:alpinist@gmail.com">alpinist@gmail.com</a>.</p>
+</main>
+</body>
+</html>
